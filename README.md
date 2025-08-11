@@ -1,9 +1,13 @@
-The primary objectives of this project are:
+Named Entity Recognition (NER) is a fundamental Natural Language Processing (NLP) technique used to identify and classify key pieces of information from unstructured text. In the legal domain, NER plays a vital role in automatically extracting important elements from case files, contracts, and judgments.
 
-Fine-tune a BERT/DistilBERT-based NER model specifically for legal text.
+This project focuses on detecting the following entities from legal documents:
 
-Leverage a custom annotated dataset for domain adaptation.
+PERSON → Names of individuals involved (lawyers, judges, plaintiffs, defendants)
 
-Maximize precision, recall, and F1-score in identifying legal entities.
+ORG → Legal and organizational entities (law firms, courts, government bodies)
 
-Provide a framework that can be reused for different legal jurisdictions and document types.
+DATE → Dates relevant to legal proceedings (filings, hearings, judgments)
+
+PROVISION → References to legal sections, clauses, acts, and statutory codes
+
+By automating the extraction process, this system enables faster legal research, document processing, and compliance monitoring.
